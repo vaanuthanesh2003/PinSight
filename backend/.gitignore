@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# Environment
+.env
+.env.local
+.env.production
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Database
+*.db
+*.sqlite3
+
+# Uploaded files
+uploads/
+
+.env
+.env.local
+.env.production
+.env.docker
+
+uploads/
+
+.env
+.env.local
+.env.production
+.env.docker
+
+uploads/
+venv/
+.venv/
+__pycache__/
+*.pyc

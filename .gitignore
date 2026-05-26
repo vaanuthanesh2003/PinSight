@@ -1,0 +1,35 @@
+cat > .gitignore <<'EOF'
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+backend/venv/
+backend/.venv/
+
+# Environment files / secrets
+.env
+.env.local
+.env.production
+.env.docker
+backend/.env
+backend/.env.local
+backend/.env.production
+backend/.env.docker
+
+# Uploaded files
+uploads/
+backend/uploads/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+*.log
+EOF

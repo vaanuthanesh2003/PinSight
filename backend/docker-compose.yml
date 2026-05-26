@@ -1,0 +1,31 @@
+services:
+  db:
+    image: postgres:16
+    container_name: pinsight-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: pinsight_db
+      POSTGRES_USER: pinsight_user
+      POSTGRES_PASSWORD: pinsight_password
+    ports:
+      - "5433:5432"
+    volumes:
+      - pinsight_postgres_data:/var/lib/postgresql/data
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: pinsight-api
+    restart: unless-stopped
+    depends_on:
+      - db
+    env_file:
+      - .env.docker
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./uploads:/app/uploads
+
+volumes:
+  pinsight_postgres_data:
